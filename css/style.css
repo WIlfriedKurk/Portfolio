@@ -2,31 +2,29 @@ body{
     background-color:#F5E9E2
 }
 
-
-
-
-
-
-
 h1{
 color :#773344;
 font-size: 23px;
 font-family:Verdana,sans-serif;
 }
 h2{
-    color:#00FF00;
+    color:#8C515E;
 }
 h3{
-    color: #0000FF;
+    color: #A17079;
 }
 .td1{
-    background-color:#F4F6F8
+    background-color:#ffc8dd
 }
 .td2{
-    background-color:#EBF2FA
+    background-color:#ffafcc
 }
 .td3{
-    background-color:#69A2B0
+    background-color:#ff99c8
+}
+.td4{
+    background-color:#E6898F
+
 }
 .xp{
     font-size: 30px;
@@ -36,9 +34,4 @@ a {
     font-weight: bold;
     font-size: 23px;
     
-}
-#txt_bleu{
-    color:#1F4E79;
-    font-weight: bold;
-    font-size: 23px; 
 }
