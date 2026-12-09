@@ -1,29 +1,34 @@
 body{
-
+    background-color: #DDDBF1;
 }
-
 h1{
 text-align: center;
-
+color:black;
 }
-h3{
-    color: #A17079;
+h2{
+    color: black;
 }
-
 .xp{
     font-size: 30px;
+}
+p{
+    font-size: 20px;
+    color:black;
+
 }
 table { 
     border-collapse: collapse; 
     border: 2px solid;
         padding: 8px; 
         text-align: center;
+        width: 1000px  ;
 }
 td    { border: 2px solid;
         padding: 8px; 
         text-align: center;
     }
 th { 
+    background-color: #DDDBF1;
     border: 2px solid;
         padding: 8px; 
         text-align: center;
@@ -32,9 +37,14 @@ th {
 img{
     width: 200px;
 }
+form{
+    color:white;
+}
+.contact_mail{
+}
 
 .menu {
-    background-color: #A47DAB;
+    background-color: #383F51;
     display: flex;
     text-align: center;
     justify-content: center;
@@ -49,7 +59,7 @@ img{
     font-size: 50px;
 }
 .menu_actif {
-    background-color: #A47DAB;
+    background-color: #383F51;
     display: flex;
     text-align: center;
     justify-content: center;
@@ -62,4 +72,7 @@ img{
     color:white;
     font-weight: bold;
     font-size: 50px;
+}
+a:visited {
+  color: white;
 }
