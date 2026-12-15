@@ -29,7 +29,7 @@ table {
 td    {
         padding: 8px; 
         text-align: center;
-        font-size: 15px;
+        font-size: 20px;
     }
 th { 
     background-color: #383F51;
@@ -85,17 +85,13 @@ a:visited {
 }
 img {
     width: 700px;
-    height: 800px;
+    height: 1000px;
     justify-content: center;
     align-items: center;
     display: flex;
     align-items: center;
 }
-.stagesA {
-    text-align:left ;
-}
 
-/*ARTICLES DE LA PAGE VEILLE */
 table.veille{
     width: 800px;
     margin: 40px auto;
